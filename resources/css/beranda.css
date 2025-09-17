@@ -1,0 +1,125 @@
+:root {
+  --pp-bg: #F1E4FF;
+  --pp-card: #cca3f7;
+  --pp-primary: #A855F7;
+  --pp-primary-2: #D946EF;
+  --pp-dark: #251B2E;
+  --pp-purple-soft: #EAD7FF;
+  --pp-purple-mid: #C084FC;
+  --pp-purple-hero: #F0D3FF;
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #eec0fa 0%, #ffffff 60%, #eec0fa 100%);
+}
+
+.pawpal-title {
+  font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+  font-weight: 900;
+  font-size: 2rem;
+  letter-spacing: 0.05em;
+  color: var(--pp-primary);
+  text-shadow: 0 2px 8px rgba(168,85,247,0.18);
+}
+
+aside {
+  background: #fff;
+  border-radius: 1.5rem 0 1.5rem 0;
+  box-shadow: 0 8px 32px rgba(168,85,247,0.10);
+  border-right: 2px solid #EAD7FF;
+}
+
+aside nav ul li a {
+  transition: background 0.2s, color 0.2s;
+}
+aside nav ul li a.bg-[var(--pp-card)] {
+  background: var(--pp-primary);
+  color:  #fff;
+}
+aside nav ul li a:hover {
+  background: var(--pp-card);
+  color: var(--pp-primary);
+}
+
+header {
+  background: #fff;
+  border-bottom: 2px solid #EAD7FF;
+  box-shadow: 0 2px 12px rgba(168,85,247,0.07);
+}
+
+.hero-section {
+  background: linear-gradient(90deg, #a691f0 3%, #ffffff 52%, #cfbdf8 100%);
+  border-radius: 2rem;
+  box-shadow: 0 8px 32px rgba(168,85,247,0.12);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section h1 {
+  color: var(--pp-primary);
+  font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+  font-weight: 900;
+  font-size: 2.5rem;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.5rem;
+}
+
+.hero-section p {
+  color: #000000;
+  font-size: 1.1rem;
+  opacity: 0.85;
+}
+
+.hero-section .hero-btn {
+  background: var(--pp-primary);
+  color: #fff;
+  border-radius: 999px;
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgba(168,85,247,0.15);
+  padding: 0.75rem 1.5rem;
+}
+.hero-section .hero-btn:hover {
+  background: var(--pp-primary-2);
+}
+
+.hero-section .hero-btn-outline {
+  background: #fff;
+  color: var(--pp-primary);
+  border: 2px solid var(--pp-primary);
+  border-radius: 999px;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+}
+.hero-section .hero-btn-outline:hover {
+  background: var(--pp-primary);
+  color: #fff;
+}
+
+.hero-section .hero-cats {
+  max-width: 320px;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 32px rgba(168,85,247,0.18);
+}
+
+.shadow-smooth {
+  box-shadow: 0 6px 20px rgba(0,0,0,.12);
+}
+.shadow-soft {
+  box-shadow: 0 8px 24px rgba(62, 19, 77, 0.15);
+}
+
+/* Card Section */
+.bg-[var(--pp-card)] {
+  background: var(--pp-card) !important;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .pawpal-title {
+    font-size: 1.3rem;
+  }
+  .hero-section h1 {
+    font-size: 1.5rem;
+  }
+}

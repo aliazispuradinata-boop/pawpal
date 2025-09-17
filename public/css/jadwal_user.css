@@ -1,0 +1,137 @@
+/* Reset */
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f3e9ff;
+  color: #4b3f6b;
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Container */
+.container { display: flex; width: 100%; }
+
+/* Sidebar */
+.sidebar {
+  width: 220px; background: #fff; padding: 20px 0;
+  position: fixed; left: 0; top: 0; bottom: 0;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+.sidebar .logo { text-align: center; margin-bottom: 20px; }
+.sidebar .logo img { width: 50px; height: 50px; border-radius: 50%; }
+.sidebar .logo h2 { font-size: 1.2em; color: #6a36ff; margin-top: 8px; }
+
+.sidebar nav ul { list-style: none; }
+.sidebar nav ul li { margin: 5px 0; }
+.sidebar nav ul li a {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 20px; text-decoration: none;
+  color: #4b3f6b; transition: 0.3s;
+}
+.sidebar nav ul li a:hover,
+.sidebar nav ul li.active a {
+  background: #e0d3ff; border-left: 5px solid #9b6dff;
+  font-weight: 600; color: #6a36ff;
+  border-radius: 0 20px 20px 0;
+}
+
+/* Main */
+.main { flex: 1; margin-left: 220px; padding: 40px; }
+
+/* Section */
+.kucing-section h1 {
+  font-size: 2em; color: #6c3bbf; margin-bottom: 8px;
+}
+.kucing-section p { color: #666; margin-bottom: 30px; }
+
+/* Summary cards */
+.summary-cards {
+  display: flex; gap: 20px; flex-wrap: wrap;
+  justify-content: center; margin-bottom: 40px;
+}
+.summary-card {
+  background: #d9c8ff; padding: 20px; border-radius: 15px;
+  min-width: 150px; text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.summary-card:hover { transform: translateY(-5px); }
+.summary-card .icon { font-size: 1.8em; }
+.summary-card .count {
+  font-size: 1.6em; font-weight: bold; color: #6c3bbf;
+}
+.summary-card .label { color: #555; font-size: 0.9em; }
+
+/* Monitor Section */
+.monitor-section {
+  display: flex; gap: 30px; justify-content: center;
+  flex-wrap: wrap; margin-top: 20px;
+}
+
+/* Cat List */
+.cat-list {
+  background: #e9dfff; padding: 20px; border-radius: 15px;
+  flex: 1; min-width: 300px; max-width: 400px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.cat-list h3 { text-align: center; margin-bottom: 15px; color: #6c3bbf; }
+.cat-card {
+  background: #fff; border: 2px solid #c9a8ff;
+  border-radius: 12px; padding: 12px;
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 12px; cursor: pointer;
+  transition: 0.3s;
+}
+.cat-card:hover { transform: translateY(-3px); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+.cat-card img {
+  width: 55px; height: 55px; border-radius: 10px; object-fit: cover;
+}
+.monitor-nama { font-weight: bold; color: #6c3bbf; }
+.monitor-ras { font-size: 0.85em; color: #555; }
+.monitor-status { font-size: 0.85em; font-weight: 600; color: #00c27a; }
+
+/* Cat Detail */
+.cat-detail {
+  background: #e9dfff; padding: 25px; border-radius: 15px;
+  flex: 1; min-width: 300px; max-width: 400px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center;
+}
+.cat-detail img {
+  width: 130px; height: 130px; border-radius: 15px;
+  object-fit: cover; margin-bottom: 15px;
+}
+.cat-detail h3 { color: #6c3bbf; margin-bottom: 8px; }
+.cat-detail p { color: #555; margin-bottom: 6px; }
+
+/* Badges */
+.badges { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 15px; }
+.badge {
+  padding: 6px 12px; border-radius: 15px; font-size: 0.85em;
+  font-weight: 500; transition: 0.3s;
+}
+.badge.sehat { background: #c8f7dc; color: #008f5a; }
+.badge.ceria { background: #d6e9ff; color: #316fff; }
+.badge.baik { background: #fff2b0; color: #c28c00; }
+.badge.suhu { background: #ffebee; color: #c62828; }
+
+/* Empty state */
+.empty-msg { text-align: center; padding: 20px; color: #666; }
+.empty-detail { text-align: center; padding: 40px; }
+.empty-detail i { font-size: 3em; color: #ccc; margin-bottom: 15px; }
+.empty-detail h3 { color: #666; margin-bottom: 10px; }
+.empty-detail p { color: #999; }
+.empty-detail .btn {
+  display: inline-block; padding: 10px 18px; margin-top: 15px;
+  background: #6c3bbf; color: #fff; border-radius: 8px;
+  text-decoration: none; transition: 0.3s;
+}
+.empty-detail .btn:hover { background: #562ca6; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main { margin-left: 0; padding: 20px; }
+  .monitor-section { flex-direction: column; align-items: center; }
+}

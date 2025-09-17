@@ -1,0 +1,283 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f9d9ff;
+  color: #fff;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+}
+
+.btn-akun {
+  border: none;
+  background: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Container */
+.container {
+  padding: 20px;
+}
+
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title-row h2 {
+  font-size: 22px;
+}
+
+.btn-tambah {
+  background: #ab35da;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.subtitle {
+  margin: 5px 0 20px;
+  color: #666;
+}
+
+/* Statistik */
+.stats {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-box {
+  flex: 1;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.stat-box h3 {
+  font-size: 20px;
+}
+
+.stat-box.active h3 { color: #2ecc71; }
+.stat-box.new h3 { color: #3498db; }
+
+/* Search */
+.search-box {
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 40%;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+/* Content Layout */
+.content {
+  display: flex;
+  gap: 20px;
+}
+
+/* Owner List */
+.owner-list {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.owner-card {
+  display: flex;
+  gap: 10px;
+  background: #e7b3ff;
+  border: 2px solid #23e25c;
+  padding: 15px;
+  border-radius: 8px;
+  align-items: center;
+}
+
+
+.owner-card2 {
+  display: flex;
+  gap: 10px;
+  background: #e7b3ff;
+  padding: 10px;
+  border-radius: 8px;
+  align-items: center;
+  width: 320px;
+  height: 100px;
+}
+
+.owner-card2 img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+
+}
+
+.owner-card img {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.owner-card h4 {
+  font-size: 16px;
+}
+
+.status {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.status.aktif {
+  background: #2ecc71;
+  color: rgb(0, 0, 0);
+}
+
+.status.baru {
+  background: #3498db;
+  color: rgb(0, 0, 0);
+}
+
+
+.detail-header {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.detail-header img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.hapus-btn {
+  position: absolute;
+  right: 15px; /* jarak dari kanan */
+  bottom: 1px; /* semakin besar nilainya, semakin jauh dari bawah */
+  margin-top: 20px; /* turunin sedikit ke bawah */
+  background: #ff6b6b;
+  border: none;
+  padding: 6px 15px;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.card-big {
+  flex: 1;
+  background: #e7b3ff;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  height: auto;
+  max-height: 350px;   /* tinggi maksimal sedang, bisa disesuaikan */
+  box-sizing: border-box;
+  
+}
+.card-big img {
+  width: 200px;
+  height: 250px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.card-big .badge.pojok-kanan {
+  position: absolute;
+  background: #23e25c;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  padding: 6px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: bold;
+}
+.card-info {
+  position: relative;
+  flex: 1;
+}
+.card-big {
+  /* ...existing styles... */
+  align-items: flex-start;
+}
+
+.card-info {
+  position: relative;
+  flex: 1;
+  margin-left: 18px; /* jarak dari foto */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* agar tulisan tidak ke tengah */
+}
+
+.card-info p, .card-info h2 {
+  margin-top: 10px; /* jarak antar tulisan */
+  margin-bottom: 0;
+  text-align: left; /* agar tidak ke tengah */
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  bottom: 1px; /* semakin besar nilainya, semakin jauh dari bawah */
+  margin-top: 35px;
+}
+
+.judul-pemilik {
+  font-size: 4.5rem;   /* Ubah sesuai kebutuhan */
+  font-weight: 700;
+  color: #251B2E;
+  margin-bottom: 0.2em;
+  line-height: 1.2;
+}
+
+.jalan {
+  color: #000000;
+}

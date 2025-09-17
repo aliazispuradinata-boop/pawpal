@@ -1,0 +1,104 @@
+/* Salin dari resources/css/beranda.css agar CSS bisa dipakai di public/css */
+:root {
+  --pp-bg: #F1E4FF;
+  --pp-card: #EAD7FF;
+  --pp-primary: #A855F7;
+  --pp-primary-2: #D946EF;
+  --pp-dark: #251B2E;
+  --pp-purple-soft: #EAD7FF;
+  --pp-purple-mid: #C084FC;
+  --pp-purple-hero: #F0D3FF;
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #F1E4FF 0%, #EAD7FF 60%, #F0D3FF 100%);
+}
+
+.pawpal-title {
+  font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+  font-weight: 900;
+  font-size: 2rem;
+  letter-spacing: 0.05em;
+  color: var(--pp-primary);
+  text-shadow: 0 2px 8px rgba(168,85,247,0.18);
+}
+
+aside {
+  background: #fff;
+  border-radius: 1.5rem 0 1.5rem 0;
+  box-shadow: 0 8px 32px rgba(168,85,247,0.10);
+  border-right: 2px solid #EAD7FF;
+}
+
+aside nav ul li a {
+  transition:background 0.2s, color 0.2s;
+}
+aside nav ul li a.bg-pp-card {
+  background: var(--pp-primary);
+  color: #fff;
+}
+aside nav ul li a:hover {
+  background: var(--pp-card);
+  color: var(--pp-primary);
+}
+
+header {
+  background: #fff;
+  border-bottom: 2px solid #EAD7FF;
+  box-shadow: 0 2px 12px rgba(168,85,247,0.07);
+}
+
+.hero-section {
+  background: linear-gradient(90deg, #8d75e6 3%, #e8befd 52%, #a788f0 100%);
+  border-radius: 2rem;
+  box-shadow: 0 8px 32px rgba(168,85,247,0.12);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section h1 {
+  color: var(--pp-primary);
+  font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+  font-weight: 900;
+  font-size: 2.5rem;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.5rem;
+}
+
+.hero-section p {
+  color: #6B21A8;
+  font-size: 1.1rem;
+  opacity: 0.85;
+}
+
+.hero-section .hero-btn {
+  background: var(--pp-primary);
+  color: #fff;
+  border-radius: 999px;
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgba(168,85,247,0.15);
+  padding: 0.75rem 1.5rem;
+}
+.hero-cats {
+  width: 50px;
+  height: 100px;
+  border-radius: 999px;
+  box-shadow: 0 4px 16px rgba(168,85,247,0.15);
+  background: none;
+  padding: 0;
+  object-fit: contain;
+.hero-cats {
+  width: 100%;
+  max-width: 15rem;
+  height: auto;
+  max-height: 15rem;
+  border-radius: 999px;
+  box-shadow: 0 4px 16px rgba(168,85,247,0.15);
+  background: none;
+  padding: 0;
+  object-fit: contain;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}

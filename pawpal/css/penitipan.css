@@ -1,0 +1,160 @@
+/* Header kiri: logo dan judul sejajar */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.pawpal-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #c19cf9;
+  margin: 0;
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: #cb9ede;
+}
+
+/* Container */
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #fff;
+  border-right: 1px solid #ddd;
+  padding: 20px 10px;
+}
+
+/* Logo kecil di sidebar dan header */
+.sidebar .logo img,
+.header .logo img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.menu {
+  display: block;
+  padding: 12px 15px;
+  margin: 6px 0;
+  border-radius: 10px;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu.active, .menu:hover {
+  background: #d8c9f7;
+  color: #5b3b9f;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.akun {
+  font-weight: bold;
+}
+
+/* Form Section */
+.form-section h1 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.form-section p {
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.form-container {
+  display: flex;
+  gap: 20px;
+}
+
+.form-box {
+  flex: 1;
+  background: #ede4ff;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.form-box h3 {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+textarea {
+  height: 60px;
+  resize: none;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.upload-box {
+  border: 2px dashed #aaa;
+  border-radius: 10px;
+  text-align: center;
+  padding: 30px;
+  color: #666;
+  background: #fff;
+}
+
+/* Button */
+.submit-btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #9b5de5;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #7a3ed6;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jadwal Penitipan Kucing</title>
+  <link rel="stylesheet" href="./css/jadwal.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <img src="./asset/logo.jpg" alt="PawPal">
+      </div>
+      <nav>
+  <a href="beranda.html" class="menu"><i>🏠</i> Beranda</a>
+  <a href="penitipan.html" class="menu"><i>➕</i> Mulai Penitipan</a>
+  <a href="#" class="menu"><i>👁</i> Kucing Saya</a>
+  <a href="#" class="menu"><i>👤</i> Pemilik</a>
+  <a href="jadwal.html" class="menu active"><i>📅</i> Jadwal</a>
+  <a href="#" class="menu"><i>💳</i> Pembayaran</a>
+      </nav>
+    </aside>
+
+  <main class="main">
+      <header class="header">
+        <div class="header-left">
+          <div class="logo">
+            <img src="./asset/logo.jpg" alt="PawPal">
+          </div>
+          <h2 class="pawpal-title">PawPal</h2>
+        </div>
+        <div class="akun">👤 Akun Saya</div>
+      </header>
+
+      <!-- Jadwal Penitipan -->
+      <section class="form-section">
+        <h1>Jadwal Penitipan</h1>
+
+        <div class="form-container">
+          <div class="form-box">
+            <label>Tanggal check-in*</label>
+            <input type="date">
+            <label>Waktu check-in</label>
+            <input type="time" value="09:00">
+          </div>
+          <div class="form-box">
+            <label>Tanggal check-out*</label>
+            <input type="date">
+            <label>Waktu check-out</label>
+            <input type="time" value="15:00">
+          </div>
+        </div>
+
+        <!-- Pilihan Layanan -->
+        <div class="form-box layanan">
+          <h3>Pilihan Layanan</h3>
+          
+          <label>Durasi Penginapan</label>
+          <div class="durasi">
+            <button>-</button>
+            <input type="text" value="1">
+            <button>+</button>
+            <span>hari (maksimal 90)</span>
+          </div>
+
+          <p>Total biaya penitipan: <b>Rp 40.000</b></p>
+
+          <div class="paket">
+            <div class="paket-info">
+              <h4>Penitipan Harian + Makan</h4>
+              <p>Tempat tinggal nyaman, makan 2x sehari, dan laporan harian untuk semua jenis kucing</p>
+            </div>
+            <div class="paket-harga">Rp 40.000/hari</div>
+          </div>
+
+          <label>Layanan Tambahan (Opsional)</label>
+          <div class="opsional">
+            <label><input type="checkbox"> Grooming</label>
+            <label><input type="checkbox"> Perawatan Kesehatan</label>
+          </div>
+        </div>
+
+        <button class="submit-btn">SELANJUTNYA</button>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

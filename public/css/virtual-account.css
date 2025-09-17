@@ -1,0 +1,438 @@
+/* Virtual Account Page Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  color: #333;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #6c3bbf;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  color: #6c3bbf;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.nav a:hover {
+  background: #6c3bbf;
+  color: white;
+}
+
+/* Main Content */
+.main-content {
+  display: flex;
+  justify-content: center;
+}
+
+.payment-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  width: 100%;
+  max-width: 600px;
+}
+
+.card-header {
+  background: linear-gradient(135deg, #6c3bbf 0%, #8b5cf6 100%);
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+.card-header .icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+.card-header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.card-header .subtitle {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.card-body {
+  padding: 30px;
+}
+
+.va-details {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Bank Info */
+.bank-info {
+  text-align: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  border-radius: 15px;
+  border: 2px solid #e2e8f0;
+}
+
+.bank-logo {
+  margin-bottom: 20px;
+}
+
+.bank-name {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1e293b;
+  background: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  display: inline-block;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.va-number {
+  margin-top: 20px;
+}
+
+.va-number label {
+  display: block;
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.va-number-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.va-number .number {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1e293b;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 2px;
+}
+
+.copy-btn {
+  background: #6c3bbf;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.copy-btn:hover {
+  background: #5b21b6;
+  transform: scale(1.05);
+}
+
+/* Payment Info */
+.payment-info {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-row .label {
+  font-weight: 600;
+  color: #374151;
+}
+
+.info-row .value {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.info-row .price {
+  color: #059669;
+  font-size: 18px;
+}
+
+.info-row .deadline {
+  color: #dc2626;
+}
+
+/* Instructions */
+.instructions {
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.instructions h3 {
+  color: #92400e;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.instructions ol {
+  padding-left: 20px;
+}
+
+.instructions li {
+  color: #78350f;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+/* Warning */
+.warning {
+  background: #fef2f2;
+  border: 1px solid #f87171;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.warning i {
+  color: #dc2626;
+  font-size: 20px;
+  margin-top: 2px;
+}
+
+.warning strong {
+  color: #991b1b;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.warning ul {
+  color: #7f1d1d;
+  padding-left: 20px;
+}
+
+.warning li {
+  margin-bottom: 4px;
+  line-height: 1.4;
+}
+
+/* No VA State */
+.no-va {
+  text-align: center;
+  padding: 40px 20px;
+  color: #6b7280;
+}
+
+.no-va i {
+  font-size: 64px;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.no-va h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #374151;
+}
+
+/* Card Footer */
+.card-footer {
+  background: #f8fafc;
+  padding: 25px 30px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.btn-primary, .btn-secondary {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background: #6c3bbf;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #5b21b6;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.btn-secondary:hover {
+  background: #d1d5db;
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card-header {
+    padding: 20px;
+  }
+
+  .card-header h1 {
+    font-size: 24px;
+  }
+
+  .card-body {
+    padding: 20px;
+  }
+
+  .va-number .number {
+    font-size: 24px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .bank-name {
+    font-size: 20px;
+    padding: 8px 16px;
+  }
+
+  .va-number .number {
+    font-size: 20px;
+    letter-spacing: 1px;
+  }
+
+  .info-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .warning {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Print Styles */
+@media print {
+  body {
+    background: white;
+  }
+
+  .header, .card-footer, .copy-btn {
+    display: none !important;
+  }
+
+  .payment-card {
+    box-shadow: none;
+    border: 1px solid #e2e8f0;
+  }
+
+  .va-number-display {
+    justify-content: center;
+  }
+}

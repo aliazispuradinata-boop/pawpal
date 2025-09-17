@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Penitipan Kucing</title>
+  <link rel="stylesheet" href="./css/penitipan.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <img src="./asset/logo.jpg" alt="PawPal">
+      </div>
+      <nav>
+        <a href="beranda.html" class="menu"><i>🏠</i> Beranda</a>
+        <a href="" class="menu active"><i>➕</i> Mulai Penitipan</a>
+        <a href="#" class="menu"><i>👁</i> Kucing Saya</a>
+        <a href="#" class="menu"><i>❤️</i> Kucing</a>
+        <a href="#" class="menu"><i>👤</i> Pemilik</a>
+        <a href="jadwal.html" class="menu"><i>📅</i> Jadwal</a>
+        <a href="#" class="menu"><i>💳</i> Pembayaran</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <header class="header">
+        <div class="header-left">
+          <div class="logo">
+            <img src="./asset/logo.jpg" alt="PawPal">
+          </div>
+          <h2 class="pawpal-title">PawPal</h2>
+        </div>
+        <div class="akun">👤 Akun Saya</div>
+      </header>
+
+      <section class="form-section">
+        <h1>Mulai Penitipan Kucing</h1>
+        <p>Isi formulir berikut untuk memulai penitipan kucing kesayangan Anda</p>
+        
+        <div class="form-container">
+          <!-- Form Pemilik -->
+          <div class="form-box">
+            <h3>Informasi Pemilik</h3>
+            <label>Nama Lengkap</label>
+            <input type="text" placeholder="Masukan nama lengkap">
+            
+            <label>Nomor Telepon</label>
+            <input type="text" placeholder="+62">
+            
+            <label>Email</label>
+            <input type="email" placeholder="Masukan Email Anda">
+            
+            <label>Alamat Lengkap</label>
+            <textarea placeholder="Jl. Contoh No 123, Jakarta"></textarea>
+          </div>
+
+          <!-- Form Kucing -->
+          <div class="form-box">
+            <h3>Informasi Kucing</h3>
+            <label>Ras Kucing*</label>
+            <input type="text" placeholder="Himalaya">
+
+            <label>Nama Kucing</label>
+            <input type="text">
+
+            <label>Usia Kucing*</label>
+            <input type="text">
+
+            <label>Berat Badan*</label>
+            <input type="text" placeholder="45 kg">
+
+            <label>Jenis Kelamin*</label>
+            <div class="radio-group">
+              <label><input type="radio" name="gender"> Jantan</label>
+              <label><input type="radio" name="gender"> Betina</label>
+            </div>
+
+            <label>Foto Kucing*</label>
+            <div class="upload-box">
+              <p>📷 Klik Untuk Upload Foto Kucing<br> JPG, PNG Maksimal 5MB</p>
+            </div>
+          </div>
+        </div>
+
+  <a href="jadwal.html"><button class="submit-btn" type="button">SELANJUTNYA</button></a>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

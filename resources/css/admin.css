@@ -1,0 +1,21 @@
+body { background: #f6eaff; font-family: 'Segoe UI', Arial, sans-serif; }
+.admin-container { display: flex; min-height: 100vh; }
+.sidebar { width: 220px; background: #e3d1f7; padding: 32px 0; display: flex; flex-direction: column; align-items: center; }
+.logo img { width: 60px; height: 60px; border-radius: 50%; margin-bottom: 24px; }
+nav { display: flex; flex-direction: column; gap: 18px; width: 100%; }
+.menu { display: flex; align-items: center; gap: 10px; padding: 12px 32px; border-radius: 8px; color: #6c3bbf; text-decoration: none; font-weight: 500; transition: background 0.2s; }
+.menu.active, .menu:hover { background: #d1c4e9; color: #3d1e6e; }
+.main { flex: 1; padding: 40px 48px; }
+header h1 { font-size: 2em; color: #6c3bbf; margin-bottom: 24px; }
+.dashboard-cards, .kucing-cards, .pemilik-cards, .jadwal-cards { display: flex; gap: 24px; flex-wrap: wrap; }
+.card, .kucing-card, .pemilik-card, .jadwal-card { background: #f3e6ff; border-radius: 12px; box-shadow: 0 2px 8px #d1c4e9; padding: 24px; min-width: 220px; margin-bottom: 18px; }
+.kucing-card img { width: 80px; height: 80px; object-fit: cover; border-radius: 8px; margin-bottom: 12px; }
+.nama { font-weight: bold; font-size: 1.1em; color: #6c3bbf; margin-bottom: 6px; }
+.ras, .pemilik, .jadwal, .status, .email, .telepon, .alamat, .checkin, .checkout { font-size: 0.95em; color: #3d1e6e; margin-bottom: 4px; }
+.status { font-weight: 500; }
+.login-container { max-width: 400px; margin: 80px auto; background: #fff; border-radius: 16px; box-shadow: 0 2px 12px #d1c4e9; padding: 32px; }
+.login-container h1 { color: #6c3bbf; margin-bottom: 24px; }
+.login-container label { display: block; margin-bottom: 8px; color: #3d1e6e; }
+.login-container input { width: 100%; padding: 10px; margin-bottom: 18px; border-radius: 6px; border: 1px solid #d1c4e9; }
+.login-container button { width: 100%; background: #6c3bbf; color: #fff; border: none; padding: 12px; border-radius: 8px; font-weight: bold; cursor: pointer; }
+.login-container .error { color: #d32f2f; background: #fbe9e7; padding: 8px 12px; border-radius: 6px; margin-bottom: 16px; }

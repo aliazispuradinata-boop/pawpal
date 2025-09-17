@@ -1,0 +1,54 @@
+.bg-profile-box {
+  background: linear-gradient(135deg, #e9d5ff 0%, #f3e8ff 100%) !important;
+  color: #3B2063 !important;
+  box-shadow: 0 6px 24px #d1b3ff40;
+  border-radius: 20px;
+}
+:root {
+  --pp-bg: #F8F8FF;
+  --pp-card: #F3E8FF;
+  --pp-dark: #333;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #f3e8ff 0%, #e9d5ff 100%) !important;
+  min-height: 100vh;
+}
+
+.pawpal-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--pp-dark);
+}
+
+.shadow-md {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.06);
+}
+.profile-box, .info-box, .bg-profile, .bg-info, .bg-[var(--pp-card)] {
+  background: linear-gradient(135deg, #a855f7 0%, #c084fc 100%) !important;
+  color: #fff !important;
+}
+
+/* Untuk tombol log out agar lebih mirip Figma */
+button,
+.btn-logout {
+  background: #b388ff !important;
+  color: #fff !important;
+  border-radius: 9999px !important;
+  font-weight: 600;
+  padding: 0.5rem 1.5rem;
+  transition: background 0.2s;
+}
+button:hover,
+.btn-logout:hover {
+  background: #a855f7 !important;
+}
+
+/* Untuk teks dan ikon di dalam card */
+.profile-box .icon,
+.bg-profile-box .icon {
+  color: #7C4DFF !important;
+  fill: #7C4DFF !important;
+}
+

@@ -1,0 +1,78 @@
+:root {
+  --pp-bg: #F1E4FF;
+  --pp-card: #EAD7FF;
+  --pp-primary: #A855F7;
+  --pp-primary-2: #D946EF;
+  --pp-dark: #251B2E;
+  --pp-purple-soft: #EAD7FF;
+  --pp-purple-mid: #C084FC;
+  --pp-purple-hero: #F0D3FF;
+}
+
+/* Fullscreen base */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #F1E4FF 0%, #EAD7FF 60%, #F0D3FF 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Pastikan wrapper utama ikut memenuhi layar */
+.main-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header tetap di atas */
+header {
+  background: #fff;
+  border-bottom: 2px solid #EAD7FF;
+  box-shadow: 0 2px 12px rgba(168,85,247,0.07);
+  z-index: 10;
+}
+
+/* Konten form isi layar penuh */
+.form-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* bisa diganti center kalau mau */
+  padding: 2px;
+  overflow-y: auto; /* scroll kalau isi form kepanjangan */
+}
+
+.form-container {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  background: var(--pp-card);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,.08);
+}
+
+.form-box > .upload-box {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Sidebar */
+aside {
+  border-radius: 1.5rem 0 1.5rem 0;
+  box-shadow: 0 8px 32px rgba(168,85,247,0.10);
+  border-right: 2px solid #EAD7FF;
+  height: 100vh; /* sidebar ikut full */
+}

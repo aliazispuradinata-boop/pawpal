@@ -1,0 +1,160 @@
+body {
+  background: linear-gradient(135deg, #f6eaff 0%, #e3d1f7 100%);
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar {
+  width: 240px;
+  background: #f3e6ff;
+  padding: 36px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 24px;
+  box-shadow: 0 4px 24px #d1c4e9;
+  margin: 24px 0 24px 24px;
+}
+.logo img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin-bottom: 28px;
+  box-shadow: 0 2px 8px #d1c4e9;
+}
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 40px;
+  border-radius: 12px;
+  color: #6c3bbf;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.15em;
+  transition: background 0.2s, color 0.2s;
+}
+.menu.active, .menu:hover {
+  background: #d1c4e9;
+  color: #3d1e6e;
+}
+.menu i {
+  font-size: 1.5em;
+}
+.main {
+  flex: 1;
+  padding: 48px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+header h1 {
+  font-size: 2.3em;
+  color: #6c3bbf;
+  margin-bottom: 8px;
+  text-align: center;
+}
+header p {
+  color: #3d1e6e;
+  margin-bottom: 24px;
+  text-align: center;
+}
+section h2 {
+  color: #6c3bbf;
+  margin-bottom: 18px;
+  text-align: center;
+}
+.dashboard-table {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto 32px auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  box-shadow: 0 4px 24px #d1c4e9;
+  border-radius: 18px;
+  overflow: hidden;
+  font-size: 1.15em;
+}
+.dashboard-table th, .dashboard-table td {
+  padding: 18px 22px;
+  border-bottom: 2px solid #e3d1f7;
+  text-align: left;
+}
+.dashboard-table th {
+  background: linear-gradient(90deg, #e3d1f7 60%, #f6eaff 100%);
+  color: #6c3bbf;
+  font-weight: 700;
+  font-size: 1.1em;
+}
+.dashboard-table tr:last-child td {
+  border-bottom: none;
+}
+.dashboard-table tbody tr {
+  transition: background 0.2s;
+}
+.dashboard-table tbody tr:hover {
+  background: #f3e6ff;
+}
+.dashboard-table td {
+  color: #3d1e6e;
+}
+.dashboard-table tbody tr:nth-child(even) {
+  background: #f6eaff;
+}
+
+.action-btn { padding: 6px 16px; border-radius: 8px; border: none; font-weight: bold; cursor: pointer; margin-right: 6px; }
+    .add-btn {
+  background: linear-gradient(90deg, #6c3bbf 60%, #a855f7 100%);
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1em;
+  box-shadow: 0 2px 8px #d1c4e9;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.add-btn:hover {
+  background: linear-gradient(90deg, #a855f7 60%, #6c3bbf 100%);
+  box-shadow: 0 4px 16px #d1c4e9;
+}
+    .edit-btn {
+  background: linear-gradient(90deg, #ffd966 60%, #fff176 100%);
+  color: #3d1e6e;
+  border: none;
+  box-shadow: 0 2px 8px #ffe082;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.edit-btn:hover {
+  background: linear-gradient(90deg, #fff176 60%, #ffd966 100%);
+  box-shadow: 0 4px 16px #ffe082;
+}
+    .delete-btn {
+  background: linear-gradient(90deg, #f44336 60%, #ff7961 100%);
+  color: #fff;
+  border: none;
+  box-shadow: 0 2px 8px #f44336;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.delete-btn:hover {
+  background: linear-gradient(90deg, #ff7961 60%, #f44336 100%);
+  box-shadow: 0 4px 16px #f44336;
+}
+    .modal-bg { position: fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.25); display:none; align-items:center; justify-content:center; z-index:999; }
+    .modal { background:#fff; border-radius:18px; padding:32px 28px; min-width:340px; box-shadow:0 4px 24px #d1c4e9; }
+    .modal h3 { color:#6c3bbf; margin-bottom:18px; }
+    .modal label { display:block; margin-top:12px; color:#3d1e6e; }
+    .modal input, .modal select { width:100%; padding:8px 12px; border-radius:8px; border:1px solid #e3d1f7; margin-top:4px; }
+    .modal .modal-actions { margin-top:24px; text-align:right; }
+    .modal .modal-actions button { margin-left:8px; }
+
